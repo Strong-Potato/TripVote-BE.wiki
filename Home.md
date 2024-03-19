@@ -1,5 +1,6 @@
 # 개요
-![image](https://github.com/laigasus/tripvote-wiki-test/assets/71982555/c48aa598-56a9-48e5-8600-806e905a1b9c)
+![300249777-c48aa598-56a9-48e5-8600-806e905a1b9c](https://github.com/Strong-Potato/TripVote-BE/assets/26517061/93a708a5-c277-4fe8-87c0-099a82a9434a)
+
 
 모두가 만족할만한 여행지, 맛집, 장소를 쉽고 빠르게 결정하고 싶어요
 
